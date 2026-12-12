@@ -1,6 +1,6 @@
 cask "spaceterm" do
-  version "0.16.1"
-  sha256 "da3798d27b2e93a5316dfa9e2098a5b158993b0d75d8381a36a560eb770deee0"
+  version "0.17.0"
+  sha256 "b1905be9ea3716ddccff5c9ef2d60620c44fdbddeb29eef45cc1edb7d63adcfe"
 
   url "https://github.com/sadiksaifi/SpaceTerm/releases/download/v#{version}/SpaceTerm-#{version}-macos-arm64.dmg"
   name "SpaceTerm"

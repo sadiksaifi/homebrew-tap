@@ -1,9 +1,9 @@
 class Hdcap < Formula
   desc "HDMI and UVC capture with Apple silicon hardware encoding"
   homepage "https://github.com/sadiksaifi/hdcap"
-  url "https://github.com/sadiksaifi/hdcap/releases/download/v0.1.1/hdcap_darwin_arm64.tar.gz"
-  version "0.1.1"
-  sha256 "d08f7370a3f9c958fbdab23b87924f5c95937264dc21d65013d15863e5165ce9"
+  url "https://github.com/sadiksaifi/hdcap/releases/download/v0.2.0/hdcap_darwin_arm64.tar.gz"
+  version "0.2.0"
+  sha256 "783f943082d8c7bb323de74564826dec5dfc345c2a3b9b09b4c635975a4169a4"
   license "GPL-3.0-only"
 
   depends_on :macos
